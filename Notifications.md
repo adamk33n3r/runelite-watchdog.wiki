@@ -1,0 +1,11 @@
+# Notifications
+- Game Message
+- Screen Flash
+- Custom Sound
+- In-Game Sound Effect
+- Text to Speech (Now supports using Eleven Labs)
+- Tray Notification
+- Overhead Text
+- Overlay
+- Request Focus
+- RuneLite Notification (to trigger things like RL Tray Notifications)
