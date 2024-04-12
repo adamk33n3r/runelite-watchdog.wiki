@@ -5,9 +5,8 @@ This plugin is intended in creating custom alerts for different events like mess
 
 ## Creating a basic alert
 
-Begin by first clicking on the Watchdog bell icon in your RuneLite sidebar shown below.  
-
 ![image](https://github.com/adamk33n3r/runelite-watchdog/assets/166688668/135fad3a-3e63-44a4-bbbc-c8d9e4610a14)
+Begin by first clicking on the Watchdog bell icon in your RuneLite sidebar. 
 
 You should now have your Watchdog panel open and might already have a few alerts available. We now need to figure out what we want an alert for, in this case we are wanting to AFK a dragon task so we will make an alert for our antifire potion. When drinking an antifire potion we can see in our chatbox we receive a message when the potion is about to expire. This will be our "trigger" for the alert.
 
