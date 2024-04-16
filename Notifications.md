@@ -1,5 +1,5 @@
 # Notifications
-- [Game Message](Game Message Notification)
+- [Game Message](Game Message)
 - Screen Flash
 - Custom Sound
 - In-Game Sound Effect
