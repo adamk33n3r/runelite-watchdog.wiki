@@ -12,3 +12,6 @@ Any, Public, Private, Friends, Clan, Guest Clan, and GIM.
 You can use the message picker to select a player chat message from a list of your recent player chat messages by clicking the eye dropper icon. It will filter player chat messages, based on which message type you have selected. Selecting "any" before clicking the eye dropper will show all game messages recently received.
 
 ![image](https://github.com/adamk33n3r/runelite-watchdog/assets/166973821/1333b73e-05ba-4b94-be73-72ba56813ddd)
+
+![image](https://github.com/adamk33n3r/runelite-watchdog/assets/166973821/a15a7be1-9948-422c-99d8-ade9c5e750cd)
+
