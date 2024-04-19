@@ -1,6 +1,6 @@
-## Game Message Notification
+## Game Message Trigger
 
-Game messages are a notification type that can act as a trigger for your alerts. You can trigger based on a specific game message, or any game message containing certain words or patterns, using * as a wildcard, or enabling and using regex.
+Game messages are a trigger type that can act as a trigger for your alerts. You can trigger based on a specific game message, or any game message containing certain words or patterns, using * as a wildcard, or enabling and using regex.
  
 ![image](https://github.com/adamk33n3r/runelite-watchdog/assets/166973821/e3725bd7-327f-4ec4-92b8-edfd52cc37ec)
 
