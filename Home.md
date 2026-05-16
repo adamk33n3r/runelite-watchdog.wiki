@@ -33,4 +33,13 @@ You can now test the alert by forcing it to trigger without having to drink a si
 
 Congratulations on making your first alert using Watchdog! Please note that this is just a taste of the many ways you can use and set up your alerts to have a better and more enjoyable experience in the game. 
 
-## Check out the [Alerts](alerts) or [Notifications](notifications) pages for more information.
+## Learn More
+
+| | |
+|---|---|
+| [Alerts](Alerts) | All alert trigger types |
+| [Actions](Actions) | All action/notification types |
+| [Common Settings](Common-Settings) | Debounce, AFK mode, and other shared options |
+| [Capture Groups](Capture-Groups) | Dynamic values in action messages |
+| [Alert Group](Alert-Group) | Organize alerts into folders |
+| [Advanced Alert](Advanced-Alert) | Visual node-graph editor for complex logic |

@@ -11,3 +11,25 @@ You can choose from several comparators:
 * &#62; (Greater than)
 * <= (Less than or equal to)
 * &#62;= (Greater than or equal to)
+
+## Mode
+
+The **Mode** dropdown controls how the changed amount is interpreted.
+
+> 📷 **Screenshot needed:** _The Stat Changed alert panel showing the Mode dropdown with Relative and Absolute options_
+
+### Relative (default)
+The amount is compared against the **change** in the stat from one tick to the next. Positive values detect boosts; negative values detect drains.
+
+Examples:
+- Changed amount = `-5`, comparator = `<=` → fires when a skill drains by 5 or more in a single tick
+- Changed amount = `1`, comparator = `>=` → fires on any boost to the skill
+
+### Absolute
+The amount is compared against the **actual current level** of the skill (after boosts and drains are applied).
+
+Examples:
+- Changed amount = `1`, comparator = `==` → fires when your Hitpoints drops to exactly 1
+- Changed amount = `50`, comparator = `<=` → fires when your Prayer falls to 50 or below
+
+Use **Absolute** mode when you care about the current value of the stat, not how much it changed.

@@ -1,11 +1,3 @@
 # Notifications
-- [Game Message](Game-Message-Notification)
-- [Screen Flash](Screen-Flash-Notification)
-- [Custom Sound](Custom-Sound-Notification)
-- [In-Game Sound Effect](In-Game-Sound-Effect-Notification)
-- Text to Speech (Now supports using Eleven Labs)
-- Tray Notification
-- [Overhead Text](Overhead-Text)
-- Overlay
-- Request Focus
-- RuneLite Notification (to trigger things like RL Tray Notifications)
+
+This page has been renamed. Please see **[Actions](Actions)** for the full list of available actions.
