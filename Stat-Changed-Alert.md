@@ -16,7 +16,7 @@ You can choose from several comparators:
 
 The **Mode** dropdown controls how the changed amount is interpreted.
 
-> 📷 **Screenshot needed:** _The Stat Changed alert panel showing the Mode dropdown with Relative and Absolute options_
+> 📷 **Screenshot needed:** _The Stat Changed alert panel showing the Mode dropdown with Relative, Absolute, and Percentage options_
 
 ### Relative (default)
 The amount is compared against the **change** in the stat from one tick to the next. Positive values detect boosts; negative values detect drains.
@@ -33,3 +33,12 @@ Examples:
 - Changed amount = `50`, comparator = `<=` → fires when your Prayer falls to 50 or below
 
 Use **Absolute** mode when you care about the current value of the stat, not how much it changed.
+
+### Percentage
+The percentage field (0–100) is used to compute a target level as `floor(base level × percentage / 100)`, where **base level** is your unboosted skill level. The current boosted level is then compared against that computed target.
+
+Examples:
+- Percentage = `50`, comparator = `<=` → fires when your boosted Prayer drops to 50% of your base level or lower (e.g. triggers at ≤ 44 if your base Prayer is 88)
+- Percentage = `25`, comparator = `<=` → fires when Hitpoints falls to 25% of your base level
+
+Use **Percentage** mode when you want the threshold to scale automatically with your character's actual skill level rather than a fixed number.
