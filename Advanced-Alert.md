@@ -266,12 +266,12 @@ Now the sound fires only on the third consecutive idle notification. The first t
 
 ## Converting an Existing Alert
 
-Right-click any regular alert or group in the alert list and select **Convert to Advanced Alert**. This creates a new Advanced Alert with:
+Click the **Convert to Advanced Alert** in any regular alert or group. This creates a new Advanced Alert with:
 - One Trigger node per source alert (each configured with the original trigger settings)
 - Action nodes mirroring all the original actions, wired in sequence
 
 The original alert is preserved and not deleted. Once you are satisfied with the converted graph, you can delete the original.
 
-> 📷 **Screenshot needed:** _Right-click context menu on a regular alert item showing the "Convert to Advanced Alert" option_
+> 📷 **Screenshot needed:** _"Convert to Advanced Alert" button on a regular alert_
 
 > 📷 **Screenshot needed:** _The resulting graph after conversion, showing trigger nodes on the left fanning into a chain of action nodes_
