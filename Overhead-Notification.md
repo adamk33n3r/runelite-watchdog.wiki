@@ -1,12 +1,15 @@
 # Overhead Text Action
 
-The Overhead Text action displays text above your player character for a configurable duration, visible to you and other players nearby.
+The Overhead Text action displays text above your player character for a configurable duration.
 
 > 📷 **Screenshot needed:** _The Overhead Text action panel showing the message field, display time spinner, and text color picker_
 
 > 📷 **Screenshot needed:** _In-game example of overhead text displayed above a player character_
 
 ---
+
+## Requirements
+You must have your Public chat turned on or you will not see the overhead text.
 
 ## Fields
 
@@ -38,6 +41,4 @@ Example:
 
 ## Notes
 
-- Overhead text is visible to other players in your vicinity, not just yourself.
 - Unlike the [Game Message](Game-Message-Notification) action, this does not write anything to the chat box.
-- If you want an invisible notification for yourself only, use Game Message or a sound-based action instead.
