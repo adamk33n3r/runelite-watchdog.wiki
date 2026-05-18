@@ -37,12 +37,13 @@ Speech rate multiplier. Higher values speak faster.
 
 ## Eleven Labs Setup
 
-1. Create an account at [elevenlabs.io](https://elevenlabs.io) and generate an API key.
-2. Open the Watchdog plugin settings (gear icon in the RuneLite plugin list).
-3. Paste your API key into the **Eleven Labs API Key** field.
-4. Return to your TTS action panel — the voice picker will now show your available voices.
+1. Create an account at [elevenlabs.io](https://elevenlabs.io) and generate an API key [here](https://elevenlabs.io/app/developers/api-keys).
+2. When creating the API key, make sure it has `Text to Speech: Access` and `Voices: Read` permissions.
+3. Open the Watchdog plugin settings (gear icon in the RuneLite plugin list).
+4. Paste your API key into the **Eleven Labs API Key** field.
+5. Return to your TTS action panel — the voice picker will now show your available voices.
 
-**Caching**: synthesized audio files are cached in `~/.runelite/cache/watchdog/`. If a message changes, a new file is generated. The cache is not automatically purged; you can clear it manually by deleting the folder.
+**Caching**: synthesized audio files are cached in `~/.runelite/cache/watchdog/`. If a message changes, a new file is generated. The cache is not automatically purged; you can clear it manually by deleting the folder or specific file. You can also delete the associated file from the alert panel.
 
 ---
 
