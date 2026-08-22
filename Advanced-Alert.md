@@ -30,12 +30,12 @@ Click the **+** icon in the Watchdog panel and select **Advanced Alert**. The no
 | Action | How |
 |---|---|
 | Zoom | Scroll wheel |
-| Pan | Middle-click drag, or right-click drag on empty canvas |
-| Add a node | Right-click on empty canvas → pick from the menu |
+| Pan | Click and drag on empty canvas |
+| Add a node | Right-click on empty canvas → pick from the menu, or drag and drop a connection to show a filtered list |
 | Move a node | Drag its title bar |
 | Connect ports | Click and drag from an output port to an input port |
-| Delete a connection | Right-click the connection line |
-| Delete a node | Right-click the node → Delete, or select and press Delete |
+| Delete a connection | Create the connection again |
+| Delete a node | Click the X |
 
 > 📷 **Screenshot needed:** _The right-click context menu on the canvas showing node categories and node types within each category_
 
